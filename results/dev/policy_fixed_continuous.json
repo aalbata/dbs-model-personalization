@@ -1,0 +1,1 @@
+{"cohort": "dev", "method": "fixed", "family": "continuous", "lam": 0.5, "criterion": "lowest cohort median of J", "params": {"a": 5.5}, "amplitude_lowest_mean": 7.0}

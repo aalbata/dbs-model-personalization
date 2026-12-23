@@ -1,0 +1,19 @@
+{
+ "rest|population|30": 0.421,
+ "rest|population|60": 0.421,
+ "rest|population|120": 0.421,
+ "rest|twin|30": 0.403,
+ "rest|twin|60": 0.409,
+ "rest|twin|120": 0.4,
+ "rest|checked_ind|30": 0.404,
+ "rest|checked_ind|60": 0.405,
+ "rest|checked_ind|120": 0.4,
+ "drift|dev|stale": 0.48,
+ "drift|dev|stale_recalibrated": 0.48,
+ "drift|dev|updated": 0.446,
+ "drift|dev|population": 0.426,
+ "drift|test|stale": 0.572,
+ "drift|test|stale_recalibrated": 0.572,
+ "drift|test|updated": 0.573,
+ "drift|test|population": 0.534
+}

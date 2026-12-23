@@ -1,0 +1,39 @@
+{
+ "regret_vs_g|synth": {
+  "rho": 0.37,
+  "adj_lo": 0.26,
+  "adj_hi": 0.48,
+  "k": 3,
+  "median_regret": 0.0056
+ },
+ "regret_vs_g|stress": {
+  "rho": 0.3,
+  "adj_lo": 0.12,
+  "adj_hi": 0.47,
+  "k": 4,
+  "median_regret": 0.0119
+ },
+ "regret_vs_g|test": {
+  "rho": 0.38,
+  "adj_lo": -0.13,
+  "adj_hi": 0.76,
+  "k": 6,
+  "median_regret": 0.01
+ },
+ "replicate|Optimizer replicate 1": {
+  "rho": 0.91,
+  "median_abs_diff_mV": 0.31
+ },
+ "replicate|Optimizer replicate 2": {
+  "rho": 0.97,
+  "median_abs_diff_mV": 0.17
+ },
+ "replicate|Calibration replicate 1": {
+  "rho": 0.68,
+  "median_abs_diff_mV": 1.33
+ },
+ "replicate|Calibration replicate 2": {
+  "rho": 0.79,
+  "median_abs_diff_mV": 0.82
+ }
+}

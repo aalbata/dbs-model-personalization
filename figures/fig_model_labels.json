@@ -1,0 +1,25 @@
+{
+ "contour_levels_db": [
+  3,
+  6,
+  10,
+  15,
+  20
+ ],
+ "peak_hz_at_s05": {
+  "0.6": 28.0,
+  "0.8": 22.5,
+  "1": 19.5,
+  "1.2": 17.0,
+  "1.5": 14.0,
+  "1.8": 12.0
+ },
+ "library_entries": 2166,
+ "library_peak_db_max": 38.8,
+ "lowest_unstable_s_min": 0.725,
+ "anchors": {
+  "dusseldorf": 40,
+  "madrid": 34
+ },
+ "delay_scales_without_instability_max": 0.7
+}

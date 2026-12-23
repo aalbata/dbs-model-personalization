@@ -1,0 +1,23 @@
+{
+ "rho_c_synth": 0.58,
+ "rho_c_test": 0.92,
+ "median_abs_error_c_test": 0.0,
+ "rho_s_off_synth": 0.91,
+ "rho_s_off_test": 0.9,
+ "median_abs_error_s_off_test": 0.064,
+ "rho_s_on_synth": 0.85,
+ "rho_s_on_test": 0.74,
+ "median_abs_error_s_on_test": 0.192,
+ "rho_g_synth": 0.44,
+ "rho_g_test": 0.42,
+ "median_abs_error_ln_g_test": 0.35,
+ "median_abs_error_ln_g_test_fixed_1": 0.22,
+ "c_low_n": 183,
+ "c_low_far_n": 39,
+ "g_at_upper_bound_test_pct": 18,
+ "g_at_lower_bound_test_pct": 6,
+ "g_bounds": [
+  0.3,
+  3.0
+ ]
+}

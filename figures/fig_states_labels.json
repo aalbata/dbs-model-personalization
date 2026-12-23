@@ -1,0 +1,6 @@
+{
+ "sd_healthy_mv": 0.018,
+ "sd_parkinsonian_mv": 0.029,
+ "sd_limit_cycle_mv": 0.43,
+ "peak_limit_cycle_hz": 20.0
+}

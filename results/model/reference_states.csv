@@ -1,0 +1,4 @@
+s,state,stn_rate_fixed_point,growth_rate,mode_hz,stn_rate_mean,v_mean,v_sd,beta_peak_hz
+-1,Healthy,28.2248,-13.4811,8.90632,28.2302,-0.701209,0.0175559,19.5
+0,Parkinsonian steady state,36.018,-16.0584,8.16653,36.0257,-0.711369,0.0292805,19.5
+1,20-Hz limit cycle,58.4178,0.367291,19.9359,60.1462,-1.57932,0.430892,20

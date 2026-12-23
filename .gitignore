@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/ds004998/
+data/madrid/
+results/logs/
+results/*/eval_seed*.csv

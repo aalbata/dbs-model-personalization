@@ -1,0 +1,12 @@
+{
+ "within_1hz_dusseldorf": 73,
+ "within_1hz_madrid": 91,
+ "more_than_3hz": 6,
+ "n_hemispheres": 74,
+ "rho_db_off_dusseldorf": 0.91,
+ "rho_db_on_dusseldorf": 0.9,
+ "rho_db_off_madrid": 0.96,
+ "rho_db_on_madrid": 0.87,
+ "s_on_lower": 44,
+ "n_both": 60
+}

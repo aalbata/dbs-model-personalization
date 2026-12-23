@@ -1,0 +1,22 @@
+{
+ "chi_all": 1.6575908683086298,
+ "chi_dev": 1.4857465892684774,
+ "dusseldorf": {
+  "n": 40,
+  "unchanged": 10,
+  "c_changed": 2,
+  "max_abs_dc": 0.050000000000000044,
+  "max_abs_ds_off": 0.17499999999999993,
+  "median_abs_ds_off": 0.024999999999999967,
+  "max_abs_ds_on": 0.825
+ },
+ "madrid": {
+  "n": 34,
+  "unchanged": 5,
+  "c_changed": 3,
+  "max_abs_dc": 0.050000000000000044,
+  "max_abs_ds_off": 0.05,
+  "median_abs_ds_off": 0.012499999999999956,
+  "max_abs_ds_on": 0.050000000000000044
+ }
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these result files, please cite the article named in the README and this repository."
+title: "Model-based personalization of deep brain stimulation amplitude from short calibration recordings: code and result files"
+type: software
+authors:
+  - family-names: Nawaz
+    given-names: Asif
+    affiliation: "Higher Colleges of Technology, United Arab Emirates"
+  - family-names: "Al Bataineh"
+    given-names: Ali
+    orcid: "https://orcid.org/0000-0001-9530-7950"
+    affiliation: "Higher Colleges of Technology, United Arab Emirates"
+repository-code: "https://github.com/aalbata/dbs-model-personalization"
+license: MIT
+keywords:
+  - deep brain stimulation
+  - Parkinson's disease
+  - mean-field model
+  - Bayesian optimization
+  - virtual patients

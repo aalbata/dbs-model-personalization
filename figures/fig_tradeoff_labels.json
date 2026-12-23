@@ -1,0 +1,63 @@
+{
+ "amplitude": {
+  "population": 6.9,
+  "fixed": 5.5,
+  "rho_twin": 0.76,
+  "rho_reference": 0.82,
+  "above_population_twin": 13,
+  "above_population_reference": 13,
+  "n": 34
+ },
+ "quarter1|population": 0.312,
+ "quarter2|population": 0.361,
+ "quarter3|population": 0.411,
+ "quarter4|population": 1.249,
+ "quarter1|fixed": 0.251,
+ "quarter2|fixed": 0.318,
+ "quarter3|fixed": 0.387,
+ "quarter4|fixed": 1.942,
+ "quarter1|twin": 0.235,
+ "quarter2|twin": 0.326,
+ "quarter3|twin": 0.399,
+ "quarter4|twin": 0.911,
+ "crossing|test|dual": 0.214,
+ "crossing|test|continuous": 0.216,
+ "crossing|synth|dual": 0.321,
+ "crossing|synth|continuous": 0.319,
+ "crossing|stress|dual": 0.326,
+ "crossing|stress|continuous": 0.31,
+ "crossing_min": 0.21,
+ "crossing_max": 0.33,
+ "retuned|dual|0.25": {
+  "median": 0.02,
+  "ci_lo": 0.005,
+  "ci_hi": 0.033
+ },
+ "retuned|dual|0.5": {
+  "median": 0.035,
+  "ci_lo": 0.02,
+  "ci_hi": 0.047
+ },
+ "retuned|dual|1": {
+  "median": 0.038,
+  "ci_lo": 0.012,
+  "ci_hi": 0.056
+ },
+ "retuned_label|dual": "0.020, 0.035, 0.038",
+ "retuned|continuous|0.25": {
+  "median": 0.02,
+  "ci_lo": 0.002,
+  "ci_hi": 0.032
+ },
+ "retuned|continuous|0.5": {
+  "median": 0.029,
+  "ci_lo": 0.008,
+  "ci_hi": 0.047
+ },
+ "retuned|continuous|1": {
+  "median": 0.029,
+  "ci_lo": 0.015,
+  "ci_hi": 0.05
+ },
+ "retuned_label|continuous": "0.020, 0.029, 0.029"
+}
